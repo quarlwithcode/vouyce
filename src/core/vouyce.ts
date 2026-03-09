@@ -54,7 +54,7 @@ export class Vouyce {
       use_exclamations: input.use_exclamations ?? false,
       max_paragraph_sentences: input.max_paragraph_sentences || 5,
       prefer_active_voice: input.prefer_active_voice ?? true,
-      custom_rules: input.custom_rules || [],
+      custom_rules: (input.custom_rules || []).map(r => ({ ...r, severity: r.severity || 'warning' })),
       examples: input.examples || [],
       brand_name: input.brand_name,
       tagline: input.tagline,
