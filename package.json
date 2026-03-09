@@ -6,7 +6,8 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "vouyce": "dist/cli/index.js"
+    "vouyce": "dist/cli/index.js",
+    "vouyce-mcp": "dist/server/index.js"
   },
   "scripts": {
     "build": "tsc",
