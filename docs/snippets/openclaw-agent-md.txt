@@ -1,0 +1,9 @@
+## Voice Checking (Vouyce)
+
+Before sending any client-facing content:
+
+1. Check it: `vouyce check "your text" -p cubicrew-brand`
+2. Fix violations (especially errors)
+3. Re-check until score >= 80
+
+Available profiles: `vouyce list`

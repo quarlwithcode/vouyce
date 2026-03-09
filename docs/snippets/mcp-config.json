@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "vouyce": {
+      "command": "vouyce-mcp",
+      "env": {
+        "VOUYCE_DIR": "/path/to/.vouyce"
+      }
+    }
+  }
+}
