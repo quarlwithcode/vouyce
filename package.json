@@ -60,6 +60,9 @@
     "dist/",
     "docs/",
     "README.md",
+    "SKILL.md",
+    "AGENTS.md",
+    "CHANGELOG.md",
     "LICENSE"
   ]
 }
